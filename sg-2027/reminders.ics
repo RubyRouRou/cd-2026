@@ -58,7 +58,7 @@ DTSTAMP:20261117T110000Z
 DTSTART;TZID=Asia/Taipei:20261230T090000
 DTEND;TZID=Asia/Taipei:20261230T091500
 SUMMARY:新加坡｜打包
-DESCRIPTION:泳衣（飯店有泳池）、英式三腳轉接頭、1/7 ATLAS 的衣服＋包鞋（不能穿球鞋、涼鞋、拖鞋）、薄外套（冷氣很強）、常用藥。
+DESCRIPTION:泳衣（飯店有泳池）、英式三腳轉接頭、1/7 ATLAS 的衣服＋包鞋（不能穿球鞋、涼鞋、拖鞋）、薄外套（冷氣很強）、折疊傘、常用藥。可選：空水壺（新加坡瓶裝水貴，自來水可以直接喝）。
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:打包
